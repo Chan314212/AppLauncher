@@ -1,0 +1,18 @@
+# 本地环境与签名密钥（切勿提交）
+local.properties
+keystore.properties
+*.keystore
+*.jks
+
+# Gradle / Kotlin 缓存与构建产物
+.gradle/
+.kotlin/
+build/
+app/build/
+*.apk
+*.aab
+dist/
+
+# IDE
+.idea/
+*.iml
